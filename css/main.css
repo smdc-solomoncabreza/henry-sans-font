@@ -1,0 +1,41 @@
+/* HENRYSANS Font Family - GitHub Pages CDN */
+
+@font-face {
+    font-family: 'HENRYSANS';
+    src: url('https://github.com/sm-smdc/henry-sans-font/tree/main/fonts/HENRYSANS-REGULAR.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HENRYSANS';
+    src: url('https://github.com/sm-smdc/henry-sans-font/tree/main/fonts/HENRYSANS-LIGHT.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HENRYSANS';
+    src: url('https://github.com/sm-smdc/henry-sans-font/tree/main/fontshttps://sm-smdc.github.io/henry-sans-font/assets/fonts/HENRYSANS-MEDIUM.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HENRYSANS';
+    src: url('https://github.com/sm-smdc/henry-sans-font/tree/main/fonts/HENRYSANS-BOLD.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HENRYSANS';
+    src: url('https://github.com/sm-smdc/henry-sans-font/tree/main/fonts/HENRYSANS-BLACK.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
